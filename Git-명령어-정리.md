@@ -1,4 +1,4 @@
-### 제목
+### git 설치 및 설정
 
 * git 설치여부 확인 : `git --version`
 * git 설치 : `apt-get install git`
@@ -13,7 +13,7 @@
 * disrectory내용을 push하는법: `git push origin --all`
 -----------------------------------------------------------------
 
-### 제목
+### Branch 명령어
 * 현재 project의 브랜치들을 보여줌 : `git branch `
 * 새로운 branch 생성과 동시에 작업 branch로 변경하기: `git checkout -b branch_name`
 * branch 삭제하기 : `git branch -d branch_name`
@@ -23,5 +23,39 @@
 * stage영역에 파일 추가  : `git add filename`
 * 한 줄 commit 메시지 기록하는 방법: `git commit -m “messages”`
 * tracked 상태의 파일 제거 : `git rm filename `
+* staging area에서만 제거하기 : `git rm --cached filename`
+* staging area 생략하기 : `git commit -a -m "message"` 
+
+### Diff 명령어
+
+* 어떤 내용이 변경되었는지 알려줌 : `git diff`
+* staged상태인 파일의 변경부분 확인 : `git diff --staged`
+* 뭉쳐 있는 공백을 하나로 취급해줌 : `git diff -b`
+* `git difftool --tool-help` 
+* diff도구 설정하기 : `git config --global merge.tool XXXX`
+* 설정된 diff도구 확인 : `git config --list`
+* tool을 사용하고 싶을때 : `git difftool --tool=XXXX`
+* 편집기에 diff메세지가 추가됨 : `git commit -v`
+
+### log 명령어 
+
+* 저장소의 커밋 history를 시간 순으로 보여줌 : `git log` 
+* 특정 directory 혹은 파일의 log를 보는방법 : `git log filename`
+* 어떤파일이 수정되고 얼마나 많은 파일이 변경되었는지 : `git log --stat`
+* 해당 repository에서 진행된 작업 로그를 확인 : `git reflog`
+* git reflog 명령어보다 조금 더 자세한 결과를 출력해 줌 : `git log -g`
+* 커밋 제목 행만 출력하는 명령 : `git log --online` 
+* 각 커밋을 사용자별로 묶어서 확인하는 명령 : `git shortlog`
+* -p 각 커밋에 적용된 patch(diff 내용)를 보여줌
+* --stat : 각 커밋에서 수정된 파일의 통계 정보를 보여줌
+* --word-diff : diff 명령의 실행 결과를 단어 단위로 보여줌
+* --shortstat : --stat 명령의 결과 중에서 수정한 파일, 추가된 라인, 삭제된 라인만 보여줌
+* --name-only : 커밋 정보 중에서 수정된 파일의 목록만 보여줌
+* --name-status:수정된 파일의 목록을 보여줄 뿐만 아니라 파일을 추가한 것인지, 수정한 것인지, 삭제한 것인지도 보여줌
+* --abbrev-commit : 40자짜리 SHA-1 체크섬을 전부 보여주는 것이 아니라 처음 몇 자만 보여줌
+* --relative-date : 정확한 시간을 보여주는 것이 아니라 "2주 전"처럼 상대적인 형식으로 보여줌
+* --graph : 브랜치와 merge 히스토리 정보까지 아스키 그래프로 보여줌
+* --pretty : 지정한 형식으로 보여줌
+
 
 
