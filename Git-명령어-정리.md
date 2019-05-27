@@ -3,7 +3,7 @@
 * git 설치여부 확인 : git --version
 * git 설치 : apt-get install git
 * git사용자 설정 : git config --global user.name "사용자이름"
-*                 git config --global user.email "사용자이메일주소"
+                  git config --global user.email "사용자이메일주소"
 * 명령어 쉽게 읽기: git config --global color.ui auto
 * 설정한 옵션들 모두 확인: git config --list
 * 사용자 이름확인 : git config user.name
