@@ -11,6 +11,8 @@
 * 디렉토리를 git저장소로 만드는법 : `git init`
 * 원격저장소와 연결 : `git remote add 저장소별칭 github주소 `
 * disrectory내용을 push하는법: `git push origin --all`
+* 원격저장소 이름 변경 : `git remote rename 원래이름 변경할이름`
+* 원격저장소 삭제 : `git remote remove 삭제할이름`
 -----------------------------------------------------------------
 
 ### Branch 명령어
@@ -64,5 +66,15 @@
 * `--grep` : 커밋 메시지 안의 텍스트를 검색함
 * `-S` : 커밋 변경(추가/삭제) 내용 안의 텍스트를 검색함
 * 즉, 코드에서 추가되거나 제거된 내용 중에 특정 텍스트가 포함되어 있는지를 검색함
+* 존재하고 있는 파일을 수정한 후,혹은 ADD명령 후,다시 예전내용으로 되돌리는 명령 : `git checkout HEAD -- filename`
+
+### git push
+* `git push origin --all`
+* --all: origin 저장소에 로컬의 모든 브랜치를 푸시함
+* `git push origin master`
+* `git push origin local_branch_name`
+* `git push origin local_branch_name:remote_new_Bname`
+* `git push origin --delete branch_name`
+
 
 
