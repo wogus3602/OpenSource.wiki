@@ -76,5 +76,18 @@
 * `git push origin local_branch_name:remote_new_Bname`
 * `git push origin --delete branch_name`
 
+### git pull
+* `git pull remote_저장소별칭 local_branch_name`  
+* origin 저장소에서 변경사항을 가져와 현재 branch에 합침 : `git pull`
+* 원격 저장소에서 변경사항을 가져와 현재 branch에 합침 : `git pull remote_저장소별칭`
+* 추적 branch 확인하는 명령 : `git branch -vv`
+* Remote branch를 tracking branch로 만듦 :
+`git checkout --track remote_저장소별칭/branch_name`
+* 이미 로컬에 존재하는 branch가 remote의 특정 branch를 추적하게 하는 명령:
+`< git branch .u remote_저장소별칭/branch_name > 명령 실행`
+* 해당 remote 저장소에 있는 branch나 tag 등 모든 레퍼런스 조회 가능:
+`git ls-remote remote_repository_name `
 
-
+### Tag
+* 일반적으로 release할 때 사용.
+* 이미 만들어진 태그가 있는지 확인함 : `git tag`
