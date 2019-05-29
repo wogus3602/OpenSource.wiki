@@ -91,3 +91,6 @@
 ### Tag
 * 일반적으로 release할 때 사용.
 * 이미 만들어진 태그가 있는지 확인함 : `git tag`
+`git tag –a v1.4 –m "my version 1.4"` 
+* -m 옵션: 태그 저장 시, 메시지를 함께 저장할 수 있음
+* tag정보와 commit 정보를 모두 확인할 수 있음 : `git show tag_version `
